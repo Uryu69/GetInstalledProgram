@@ -9,7 +9,8 @@ import the function in your powershell profile to use it as a native command. It
 .PARAMETER ProgramName
 This parameter is optional. If you provide a program name, it will return the list of installed programs that match the name. If you don't provide a program name, it will return all installed programs.
 
-
+.PARAMETER Uninstall
+This parameter will trigger the uninstall of the program you havve program name for. It will return the uninstall string of the program.
 #>
 
 
